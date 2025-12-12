@@ -1,0 +1,96 @@
+.container {
+    background-color: var(--color-surface);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    overflow: hidden;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--font-mono);
+
+    th,
+    td {
+        padding: 1rem;
+        text-align: left;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    th {
+        background-color: rgba(255, 255, 255, 0.02);
+        color: var(--color-accent-muted);
+        font-size: 0.85rem;
+        font-weight: 400;
+    }
+
+    td {
+        color: var(--color-foreground);
+        font-size: 0.9rem;
+    }
+
+    tr:last-child td {
+        border-bottom: none;
+    }
+}
+
+.name {
+    font-weight: 700;
+    color: var(--color-accent);
+}
+
+.key {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    code {
+        background: rgba(0, 0, 0, 0.3);
+        padding: 0.25rem 0.5rem;
+        border-radius: 4px;
+        font-size: 0.8rem;
+        color: var(--color-accent-muted);
+    }
+}
+
+.status {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+
+    &.active {
+        background-color: rgba(212, 222, 209, 0.1);
+        color: var(--color-accent);
+        border: 1px solid var(--color-accent);
+    }
+
+    &.inactive {
+        background-color: rgba(255, 255, 255, 0.05);
+        color: var(--color-accent-muted);
+    }
+}
+
+.iconBtn {
+    background: none;
+    border: none;
+    color: var(--color-accent-muted);
+    cursor: pointer;
+    padding: 0.25rem;
+    border-radius: 4px;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &:hover {
+        color: var(--color-accent);
+        background-color: rgba(255, 255, 255, 0.05);
+    }
+
+    &.danger:hover {
+        color: #ff6b6b;
+        background-color: rgba(255, 107, 107, 0.1);
+    }
+}
